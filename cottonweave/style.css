@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    /* justify-content: space-between; */
+    padding: 0px 90px;
+    padding-top: 145px;
+    gap: 50px;
+}
+#left{
+    height: 100%;
+    width: 50%;
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-bottom: 50px;
+}
+#left h1{
+    font-size: 100px;
+    font-weight: 200;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    line-height:100px ;
+   
+}
+
+#bottom_left{
+    height: 40%;
+    width: 100%;
+    /* background-color: purple; */
+}
+#color{
+    /* background-color: lavender; */
+    width: fit-content;
+    padding: 10px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    border: 1px solid black;
+}
+#color h5{
+    font-size: 20px;
+    margin: 0px 10px;
+    font-weight: 300;
+}
+#color1{
+    height: 20px;
+    width: 20px;
+    background-color: yellow;
+    border-radius: 50%;
+    /* border: 2px solid black; */
+    margin: 3px;
+}
+#color2{
+    height: 20px;
+    width: 20px;
+    background-color: red;
+    border-radius: 50%;
+    /* border: 2px solid black; */
+}
+#left h2{
+    margin: 10px;
+    margin-top: 39px;
+}
+#left p{
+    margin: 10px;
+    line-height: 20px;
+    color: #444;
+}
+#right{
+    height: 85%;
+    width: 25%;
+    /* background-color: pink; */
+    position: relative;
+}
+#righttop{
+    height: 50px;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#righttop h4{
+    font-size: 15px;
+    font-weight: 500;
+}
+#righttop h5{
+    font-size: 10px;
+}
+#righttop i{
+    color:gold;
+}
+#right img{
+    height:90% ;
+    width: 100%;
+    object-fit: cover;
+}
+#round{
+    position: absolute;
+    height: 100px;
+    width: 100px;
+   
+    background-color: rgb(29, 28, 32);
+    color: white;
+    border-radius: 50%;
+    right: -15%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 30%
+    
+    
+}
+#round h5{
+    font-size: 15px;
+    font-weight: 400;
+}
+#rotate {
+    position: absolute;
+    left:-30%;
+    bottom: 20%;
+    rotate: -90deg;
+}
